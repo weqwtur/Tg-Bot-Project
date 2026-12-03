@@ -505,6 +505,48 @@ a {
 }
 
 
+/* Page load animation */
+
+.lp-main > section,
+.lp-main > figure {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Section delays */
+.lp-hero {
+  animation-delay: 0.05s;
+}
+
+.lp-shot {
+  animation-delay: 0.18s;
+}
+
+.lp-what {
+  animation-delay: 0.30s;
+}
+
+.lp-why {
+  animation-delay: 0.42s;
+}
+
+.lp-learn {
+  animation-delay: 0.54s;
+}
+
+.lp-cta {
+  animation-delay: 0.66s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
 /* Responsive - Tablets */
 @media (min-width: 601px) and (max-width: 1024px) {
   .content {
@@ -588,7 +630,7 @@ a {
   .step-title strong {
     font-size: 15px;
   }
-  
+
   .lp-steps {
     display: flex;
     overflow-x: auto;
@@ -608,6 +650,25 @@ a {
     margin: 0;
     scroll-snap-align: start;
   }
+
+  .lp-title br,
+  .lp-why h2 br {
+    display: none;
+  }
+
+  .lp-title,
+  .lp-main h2 {
+    text-wrap: balance;
+  }
+
+  .lp-main p {
+    text-wrap: pretty;
+  }
+
+  .lp-cta {
+    padding-top: 64px;
+    padding-bottom: 72px;
+  }
 }
 
 
@@ -622,5 +683,12 @@ a {
 
   html {
     scroll-behavior: auto;
+  }
+
+  .lp-main > section,
+  .lp-main > figure {
+    opacity: 1;
+    transform: none;
+    animation: none;
   }
 }
