@@ -588,6 +588,26 @@ a {
   .step-title strong {
     font-size: 15px;
   }
+  
+  .lp-steps {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    gap: 16px;
+  }
+
+  .lp-steps::-webkit-scrollbar {
+    display: none;
+  }
+
+  .lp-steps li {
+    flex: 0 0 82%;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    scroll-snap-align: start;
+  }
 }
 
 
